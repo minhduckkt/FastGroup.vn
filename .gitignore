@@ -21,6 +21,12 @@ siemens-chinh-hang/
 # Day bang _tools/spotsee/deploy/DAY-SPOTSEE-LEN-CLOUDFLARE.bat
 spotsee-viet-nam/
 
+# Portal ASCO (~200,5 MB, 2.844 file — 91% la 2.396 trang HTML) phuc vu bang Cloudflare Worker
+# rieng "fastgroup-asco-valve-chinh-hang", deploy 05/12/2026, da kiem tra 2844/2844 URL tra ve 200.
+# Chuyen sang Worker con sua luon loi assets/idx/_.js bi Jekyll bo qua nen 404 tren GitHub Pages.
+# Day bang _tools/asco-valve-chinh-hang/deploy/DAY-ASCO-LEN-CLOUDFLARE.bat
+asco-valve-chinh-hang/
+
 # Portal Schneider (~452 MB, 26.896 file) cung phuc vu bang Cloudflare Worker rieng.
 # Truoc day chi la untracked chu khong duoc ignore — mot lan "git add -A" hoac them vao
 # NEWFILES trong _push.bat la day 452 MB len repo va vuot nguong 1 GB cua GitHub Pages ngay.
