@@ -16,3 +16,4 @@ Sitemap: https://fastgroup.vn/abb-chinh-hang/sitemap.xml
 Sitemap: https://fastgroup.vn/asco-valve-chinh-hang/sitemap.xml
 Sitemap: https://fastgroup.vn/schneider-viet-nam/sitemap.xml
 Sitemap: https://fastgroup.vn/siemens-chinh-hang/sitemap.xml
+Sitemap: https://fastgroup.vn/eaton-chinh-hang/sitemap.xml

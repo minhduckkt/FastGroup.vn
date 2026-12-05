@@ -236,6 +236,21 @@
            'Nơi giao hàng: \n' +
            'Thời điểm cần hàng: '
     },
+    'EATON': {
+      maker:  'Eaton Corporation plc',
+      origin: 'Ireland (tập đoàn); nơi sản xuất theo từng mã',
+      scope:  'Thiết bị điện công nghiệp Eaton: MCCB Power Defense, ACB Magnum, Series C/G, contactor và khởi động từ XT IEC / DIL / Freedom NEMA, nút nhấn 10250T và M22, biến tần SVX và PowerXL, cầu chì Bussmann, chống sét SPD, tủ và giá đỡ B-Line, thiết bị phòng nổ Crouse-Hinds',
+      role:   'Nhà cung cấp sản phẩm Eaton chính hãng tại Việt Nam',
+      proof:  '',
+      tpl: 'Vui lòng báo giá Eaton {model}.\n' +
+           'Part number đầy đủ (hoặc ảnh nhãn thiết bị): \n' +
+           'Số lượng: \n' +
+           'Điện áp làm việc / điện áp điều khiển: \n' +
+           'Mã đang dùng cần thay (nếu có): \n' +
+           'Yêu cầu chứng từ: CO, CQ\n' +
+           'Nơi giao hàng: \n' +
+           'Thời điểm cần hàng: '
+    },
     'Siemens SIRIUS': {
       maker:  'Siemens AG',
       origin: 'Theo nơi sản xuất của từng mã',
